@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#29372b">
+  <meta name="description" content="Férias em Boa Companhia. Uma semana de oficinas, histórias e encontros nas Naves, de 18 a 22 de janeiro de 2027.">
+  <title>Férias em Boa Companhia · Oficina do Parque</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Ir para o conteúdo</a>
+  <header class="topo" id="inicio">
+    <div class="wrap barra">
+      <a class="marca" href="#inicio"><span class="selo" aria-hidden="true">✳</span> Férias em<br>Boa Companhia</a>
+      <nav aria-label="Navegação principal">
+        <a href="#programacao">Programação</a>
+        <a href="#cafe">Café com Prosa</a>
+        <a href="#mostra">Mostra</a>
+        <a href="#equipe">Para a equipe</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" aria-labelledby="titulo">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="sobretitulo">COLÔNIA DE FÉRIAS DAS NAVES</p>
+          <h1 id="titulo">Férias em<br><em>Boa Companhia</em></h1>
+          <p class="tema">Histórias que a gente carrega</p>
+          <p class="introducao">Fotos, músicas e lembranças do bairro são o ponto de partida para uma semana de oficinas e encontros. Cada pessoa escolhe o que quer criar e compartilhar.</p>
+          <a class="botao" href="#programacao">Ver programação <span aria-hidden="true">↓</span></a>
+        </div>
+        <figure class="foto">
+          <img src="./assets/encontro.webp" alt="Três pessoas conversam e riem ao redor de uma mesa com fotografias e xícaras." width="896" height="1120" fetchpriority="high">
+          <figcaption>Imagem ilustrativa</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="resumo" aria-label="Informações do encontro">
+      <dl class="wrap resumo-grid">
+        <div><dt>PERÍODO</dt><dd>18 a 22 de janeiro de 2027</dd></div>
+        <div><dt>PÚBLICO</dt><dd>A definir</dd></div>
+        <div><dt>CAPACIDADE DE REFERÊNCIA</dt><dd>20 pessoas</dd></div>
+        <div><dt>SEGUNDA A QUINTA</dt><dd>4 horas por encontro</dd></div>
+      </dl>
+    </section>
+
+    <section class="secao wrap" id="programacao" aria-labelledby="programacao-titulo">
+      <div class="abertura">
+        <div><p class="sobretitulo">A SEMANA</p><h2 id="programacao-titulo">O que vamos fazer</h2></div>
+        <p>A proposta permite participar da semana inteira ou escolher os dias de interesse. De segunda a quinta, o Café com Prosa acontece entre as duas oficinas.</p>
+      </div>
+      <div id="dias" class="dias" aria-label="Dias da programação" hidden></div>
+      <div id="agenda">
+        <article id="segunda" class="dia">
+          <p class="data">Segunda · 18 de janeiro</p>
+          <h3>O bairro pelas nossas lentes</h3>
+          <div class="oficinas">
+            <div><h4>A cidade que a gente conhece</h4><p>Em grupo, use a IA para levantar perguntas sobre o bairro e compare as respostas com as lembranças de quem vive nele.</p></div>
+            <div><h4>Uma boa foto com o celular</h4><p>Em duplas, experimente enquadramento e luz ao fotografar detalhes da unidade ou fazer retratos.</p></div>
+          </div>
+          <p class="provocacao"><strong>Para o Café com Prosa</strong> Que lugar do bairro tem uma história para você?</p>
+        </article>
+        <article id="terca" class="dia">
+          <p class="data">Terça · 19 de janeiro</p>
+          <h3>Músicas e histórias em voz alta</h3>
+          <div class="oficinas">
+            <div><h4>Músicas que marcaram época</h4><p>Escolha uma faixa, conte por que ela ficou na memória e ajude a montar a playlist do grupo.</p></div>
+            <div><h4>Histórias de um minuto</h4><p>Em duplas, prepare perguntas e grave relatos curtos no formato de podcast, com a concordância de quem vai falar.</p></div>
+          </div>
+          <p class="provocacao"><strong>Para o Café com Prosa</strong> Que música te leva de volta a um momento da sua vida?</p>
+        </article>
+        <article id="quarta" class="dia">
+          <p class="data">Quarta · 20 de janeiro</p>
+          <h3>Do cartão-postal ao vídeo</h3>
+          <div class="oficinas">
+            <div><h4>Cartões-postais do bairro</h4><p>Combine fotos, textos curtos e colagens para criar cartões. A montagem pode ser feita em papel ou no Canva.</p></div>
+            <div><h4>Fotos que viram filme</h4><p>Em pequenos grupos, escolha uma sequência de imagens e monte um vídeo curto no CapCut com apoio da equipe.</p></div>
+          </div>
+          <p class="provocacao"><strong>Para o Café com Prosa</strong> Qual foto você escolheria para contar uma história?</p>
+        </article>
+        <article id="quinta" class="dia">
+          <p class="data">Quinta · 21 de janeiro</p>
+          <h3>Mostra aberta com música</h3>
+          <div class="oficinas">
+            <div><h4>Montagem da mostra e oficina de DJ</h4><p>Organize as produções, prepare as legendas e experimente a seleção e a sequência de músicas para receber os convidados.</p></div>
+            <div><h4>Mostra com convidados</h4><p>Compartilhe as fotos, os cartões, os áudios e os vídeos escolhidos pelo grupo. Cada pessoa decide se quer apresentar o próprio trabalho.</p></div>
+          </div>
+          <p class="provocacao"><strong>Para o Café com Prosa</strong> O que você gostaria que os convidados vissem na mostra?</p>
+        </article>
+        <article id="sexta" class="dia">
+          <p class="data">Sexta · 22 de janeiro</p>
+          <h3>Passeio em articulação</h3>
+          <p>A proposta é fazer um passeio gratuito para o grupo. O destino, o horário e o transporte estão a definir. Se a saída for confirmada, a pausa do Café com Prosa acompanha o roteiro.</p>
+          <p class="provocacao"><strong>Se o passeio acontecer</strong> O que mais surpreendeu você durante a visita?</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="secao cafe" id="cafe" aria-labelledby="cafe-titulo">
+      <div class="wrap duas-colunas">
+        <div>
+          <p class="sobretitulo">ENTRE AS OFICINAS</p>
+          <h2 id="cafe-titulo">Café com Prosa</h2>
+          <p>Uma pausa de 40 minutos para conversar a partir de uma pergunta diferente a cada dia. As histórias da roda ajudam a escolher o que vira foto, áudio, cartão-postal ou vídeo.</p>
+        </div>
+        <aside class="bilhete" aria-label="Planejamento do lanche">
+          <p class="sobretitulo">POSSIBILIDADE EM ESTUDO</p>
+          <h3>Lanche para o Café com Prosa</h3>
+          <p>Estamos avaliando oferecer um lanche durante o Café com Prosa nos dias da colônia. A oferta e o cardápio estão a definir.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="secao wrap" id="mostra" aria-labelledby="mostra-titulo">
+      <div class="abertura">
+        <div><p class="sobretitulo">QUINTA · 21 DE JANEIRO</p><h2 id="mostra-titulo">Histórias para compartilhar</h2></div>
+        <p>A mostra reúne as produções da semana e abre espaço para que o grupo apresente aos convidados o que escolheu compartilhar.</p>
+      </div>
+      <dl class="producoes">
+        <div><dt>Mapa de memórias</dt><dd>Lugares escolhidos pelo grupo, fotos do cotidiano e retratos feitos em dupla.</dd></div>
+        <div><dt>Playlist e entrevistas</dt><dd>Músicas que marcaram a turma e pequenos relatos gravados durante as oficinas.</dd></div>
+        <div><dt>Cartões e vídeos</dt><dd>Colagens, cartões-postais e filmes curtos montados com fotos e lembranças do bairro.</dd></div>
+      </dl>
+    </section>
+
+    <section class="secao equipe" id="equipe" aria-labelledby="equipe-titulo">
+      <div class="wrap">
+        <div class="abertura">
+          <div><p class="sobretitulo">GUIA DE APLICAÇÃO</p><h2 id="equipe-titulo">Como organizar o encontro</h2></div>
+          <p>Quatro horas por dia, de segunda a quinta. A sexta segue a programação que vier a ser confirmada.</p>
+        </div>
+        <ol class="ritmo" aria-label="Distribuição das quatro horas">
+          <li><strong>20 min</strong>Recepção</li>
+          <li><strong>80 min</strong>Oficina 1</li>
+          <li><strong>40 min</strong>Café com Prosa</li>
+          <li><strong>80 min</strong>Oficina 2</li>
+          <li><strong>20 min</strong>Fechamento</li>
+        </ol>
+        <div class="preparo">
+          <details open><summary>Acolhimento e acessibilidade</summary><p>Prepare instruções em letra ampliada, assentos para as atividades e apoio em duplas para quem precisar de ajuda com o celular. Combine a dinâmica de participação após a definição do público.</p></details>
+          <details><summary>Materiais, registros e mostra</summary><p>Preveja celulares, papel, material de colagem, reprodução de áudio, apoio para projeção e espaço para expor os trabalhos. Peça autorização específica para divulgar fotos e áudios.</p></details>
+          <details><summary>Passeio e lanche</summary><p>Verifique acesso para o grupo de referência, disponibilidade, transporte, horários e um local para a pausa. Mantenha o lanche como possibilidade até a definição da oferta.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap rodape"><strong>Oficina do Parque</strong><span>Férias em Boa Companhia</span><a href="#inicio">Voltar ao topo ↑</a></div></footer>
+</body>
+</html>
